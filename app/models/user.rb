@@ -3,6 +3,9 @@ class User < ApplicationRecord
 	has_many :loans, dependent: :destroy
 	has_many :book_copies, through: :loans
 
+	# a user can have one avatar
+	has_one_attached :avatar
+
 	enum :role, { member: 0, librarian: 1, admin:2 }, prefix: true
 
 	# VALIDATIONS
