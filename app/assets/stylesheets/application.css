@@ -52,15 +52,24 @@
   transition: 0.3s;
 }
 
-.book-card-container {
-  width: 50%;
+.book-card-container,
+.user-card-container  {
   margin: auto;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 36px;
 }
 
-.book-card {
+.book-card-container {
+  width: 50%;
+}
+.user-card-container {
+  width: 100%;
+}
+
+
+.book-card,
+.user-card {
   width: fit-content;
   border: 1px solid #ddd;
   padding: 1rem 2rem;
@@ -88,4 +97,11 @@
   padding: 20px;
   border-radius: 8px;
   min-width: 400px;
+}
+
+
+
+.boxes-container {
+  display: flex;
+  gap: 24px;
 }

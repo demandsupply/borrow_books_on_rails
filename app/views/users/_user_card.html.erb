@@ -1,0 +1,25 @@
+
+<div class="user-card">
+  <h3>User #<%= user.id %></h3>
+
+  <div class="boxes-container">
+    <div class="box-left">
+      <p><strong>Avatar:</strong> <%= user.avatar %></p> 
+
+    </div>
+    <div class="box-right">
+      <p><strong>Name:</strong> <%= user.name %></p>
+      <p><strong>Email:</strong> <%= user.email %></p>
+      <p><strong>Role:</strong> <%= user.role %></p>
+      <p><strong>Active:</strong> <%= user.active %></p>
+      <p><strong>Loans Count:</strong> <%= user.loans_count %></p>
+
+    </div>
+
+  </div>
+
+  <div class="user-actions">
+    <%= link_to "View"%> 
+    <%= link_to "Edit" %> 
+  </div>
+</div>
