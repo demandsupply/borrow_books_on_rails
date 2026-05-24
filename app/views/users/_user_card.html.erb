@@ -4,7 +4,11 @@
 
   <div class="boxes-container">
     <div class="box-left">
-      <p><strong>Avatar:</strong> <%= user.avatar %></p> 
+      <% if user.avatar.attached? %>
+        <%= image_tag user.avatar %>
+      <% else %>
+        <%= image_tag("https://cdn-icons-png.freepik.com/256/9347/9347572.png") %>
+      <% end %>
 
     </div>
     <div class="box-right">
@@ -19,7 +23,6 @@
   </div>
 
   <div class="user-actions">
-    <%= link_to "View"%> 
-    <%= link_to "Edit" %> 
+    <%= link_to "Edit", edit_user_path(user) %> 
   </div>
 </div>
